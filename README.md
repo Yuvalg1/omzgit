@@ -48,6 +48,8 @@ In any page, the following behavior is consistent:
 
 ```y``` - yanks relevant information from current row
 
+Don't know what other options you have? Simply press ```h``` or ```?``` at any point to show all available commands
+
 ### Files
 
 Here you can stage, unstage, discard, and commit files. On the left are the files changed, and on the right is the diff.
